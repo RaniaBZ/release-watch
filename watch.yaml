@@ -1,0 +1,9 @@
+repos:
+  - crewAIInc/crewAI
+  - openai/openai-agents-python
+  - langchain-ai/langgraph
+  - pydantic/pydantic-ai
+alert_on: [breaking, security]   # email only when a release has one of these
+include_prereleases: false
+max_per_repo: 10
+model: gpt-4.1-mini

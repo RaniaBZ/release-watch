@@ -1,0 +1,47 @@
+name: watch
+on:
+  schedule:
+    - cron: "30 3 * * *"   # 09:00 IST every day
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: watch
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - name: Load state
+        run: |
+          if git ls-remote --exit-code --heads origin state >/dev/null 2>&1; then
+            git fetch origin state
+            git show origin/state:state.json > state.json
+          else
+            echo '{}' > state.json
+          fi
+      - name: Check releases
+        run: python -m relwatch run --config watch.yaml --state state.json
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save state
+        run: |
+          cp state.json "$RUNNER_TEMP/state.json"
+          git config user.name "release-watch"
+          git config user.email "release-watch@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin state >/dev/null 2>&1; then
+            git checkout -f -B state origin/state
+          else
+            git checkout --orphan state
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+          cp "$RUNNER_TEMP/state.json" state.json
+          git add -f state.json
+          git diff --cached --quiet || { git commit -m "update state"; git push origin state; }

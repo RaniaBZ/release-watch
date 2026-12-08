@@ -1,0 +1,362 @@
+{
+  "cases": 21,
+  "analyst": {
+    "breaking": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 18,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "security": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 1,
+      "tn": 8,
+      "precision": 1.0,
+      "recall": 0.9
+    }
+  },
+  "keyword_baseline": {
+    "breaking": {
+      "tp": 2,
+      "fp": 4,
+      "fn": 1,
+      "tn": 14,
+      "precision": 0.3333333333333333,
+      "recall": 0.6666666666666666
+    },
+    "security": {
+      "tp": 10,
+      "fp": 1,
+      "fn": 0,
+      "tn": 7,
+      "precision": 0.9090909090909091,
+      "recall": 1.0
+    }
+  },
+  "dropped_ungrounded_quotes": 2,
+  "errors": 0,
+  "all_correct": 20,
+  "rows": [
+    {
+      "id": "c01",
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.34",
+      "ok": true,
+      "gold": {
+        "breaking": true,
+        "security": null
+      },
+      "pred": {
+        "breaking": true,
+        "security": false
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c02",
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.33",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": false
+      },
+      "pred": {
+        "breaking": false,
+        "security": false
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c03",
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.12",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": false
+      },
+      "pred": {
+        "breaking": false,
+        "security": false
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c04",
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.49",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": false
+      },
+      "pred": {
+        "breaking": false,
+        "security": false
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c05",
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.28",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": false
+      },
+      "pred": {
+        "breaking": false,
+        "security": false
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c06",
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.19",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": true
+      },
+      "pred": {
+        "breaking": false,
+        "security": true
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c07",
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.48",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": true
+      },
+      "pred": {
+        "breaking": false,
+        "security": true
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c08",
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.31",
+      "ok": false,
+      "gold": {
+        "breaking": false,
+        "security": true
+      },
+      "pred": {
+        "breaking": false,
+        "security": false
+      },
+      "dropped": 1
+    },
+    {
+      "id": "c09",
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.13",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": true
+      },
+      "pred": {
+        "breaking": false,
+        "security": true
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c10",
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.15",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": true
+      },
+      "pred": {
+        "breaking": false,
+        "security": true
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c11",
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.50",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": true
+      },
+      "pred": {
+        "breaking": false,
+        "security": true
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c12",
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.26.0",
+      "ok": true,
+      "gold": {
+        "breaking": true,
+        "security": null
+      },
+      "pred": {
+        "breaking": true,
+        "security": false
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c13",
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.21.0",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": false
+      },
+      "pred": {
+        "breaking": false,
+        "security": false
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c14",
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.19.0",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": false
+      },
+      "pred": {
+        "breaking": false,
+        "security": false
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c15",
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.22.3",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": true
+      },
+      "pred": {
+        "breaking": false,
+        "security": true
+      },
+      "dropped": 1
+    },
+    {
+      "id": "c16",
+      "repo": "langchain-ai/langgraph",
+      "tag": "1.2.21",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": true
+      },
+      "pred": {
+        "breaking": false,
+        "security": true
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c17",
+      "repo": "langchain-ai/langgraph",
+      "tag": "1.2.25",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": false
+      },
+      "pred": {
+        "breaking": false,
+        "security": false
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c18",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v1.107.11",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": true
+      },
+      "pred": {
+        "breaking": false,
+        "security": true
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c19",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v1.107.9",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": true
+      },
+      "pred": {
+        "breaking": false,
+        "security": true
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c20",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.48.0",
+      "ok": true,
+      "gold": {
+        "breaking": false,
+        "security": false
+      },
+      "pred": {
+        "breaking": false,
+        "security": false
+      },
+      "dropped": 0
+    },
+    {
+      "id": "c21",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.51.0",
+      "ok": true,
+      "gold": {
+        "breaking": true,
+        "security": null
+      },
+      "pred": {
+        "breaking": true,
+        "security": false
+      },
+      "dropped": 0
+    }
+  ],
+  "model": "gpt-4.1-mini",
+  "tokens_in": 311551,
+  "tokens_out": 13949
+}
