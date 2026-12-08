@@ -46,7 +46,7 @@ To schedule it, fork the repo, add those as repository secrets together with `OP
 
 ## Limitations
 
-Labels come from one person reading the notes, and the set is small. GitHub pauses scheduled workflows after 60 days without repository activity.
+Labels come from one person reading the notes, and the set is small. The analyst's prompt rules were written after reading these same 21 releases, two of them name traps from the set, so the score is optimistic and needs a fresh held-out set. GitHub pauses scheduled workflows after 60 days without repository activity.
 
 ## License
 
