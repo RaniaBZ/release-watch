@@ -1,7 +1,7 @@
 name: watch
 on:
   schedule:
-    - cron: "25 10 * * *"   # TEMP test: 15:55 IST. Change back to "47 3 * * *" (09:17 IST) after the test
+    - cron: "35 10 * * *"   # TEMP test: 16:05 IST. Change back to "47 3 * * *" (09:17 IST) after the test
   workflow_dispatch:
 permissions:
   contents: write
